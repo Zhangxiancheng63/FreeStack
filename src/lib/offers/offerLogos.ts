@@ -426,6 +426,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'kunavo-api-error-diagnoser': '/logos/brand-kunavo.png',
   'agnost-ai-agent-evals': '/logos/brand-agnost-ai.png',
   'amafloat-local-inference': '/logos/amafloat.webp',
+  'priceguard-woo': '/logos/priceguard-woo.svg',
   'binorytools-json-formatter': '/logos/binorytools.svg',
   'zen-workload-cli': '/logos/zen-workload-cli.svg',
   'taskrail-agent-cli': '/logos/taskrail-agent-cli.svg',
